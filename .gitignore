@@ -1,0 +1,16 @@
+# Arquivos compilados
+*.class
+out/
+
+# Arquivos das IDEs
+.idea/
+.vscode/
+*.iml
+
+# Dados gerados pelo programa
+equipamentos.csv
+reservas.csv
+
+# Arquivos temporarios
+*.log
+*.zip
